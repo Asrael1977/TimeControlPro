@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="timecontrolpro.controladorfx.TrabajadorController"
+      stylesheets="@estilos.css"
+      spacing="18"
+      alignment="CENTER"
+      padding="35">
+
+    <!-- TÍTULO -->
+    <Label text="Panel del Trabajador"
+           styleClass="titulo" />
+
+    <!-- USUARIO LOGUEADO -->
+    <Label fx:id="lblUsuario"
+           styleClass="usuario" />
+
+    <!-- BOTÓN FICHAR ENTRADA -->
+    <Button text="Fichar Entrada"
+            onAction="#ficharEntrada"
+            prefWidth="240" />
+
+    <!-- BOTÓN FICHAR SALIDA -->
+    <Button text="Fichar Salida"
+            onAction="#ficharSalida"
+            prefWidth="240" />
+
+    <!-- BOTÓN CERRAR SESIÓN -->
+    <Button text="Cerrar sesión"
+            onAction="#cerrarSesion"
+            prefWidth="240"
+            style="-fx-background-color: #95a5a6;" />
+
+</VBox> 
+         
